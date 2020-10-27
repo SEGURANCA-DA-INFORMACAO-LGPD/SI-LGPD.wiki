@@ -1,12 +1,26 @@
 ### Esta wiki tem o objetivo de descrever e detalhar a motivação, o escopo e as tecnologias deste projeto.
 
-Para visualizar o código fonte do projeto, acesse:
+<p>
+  :point_right: <a href="https://sakavault-app-teal.vercel.app">Acesse a interface</a> 
+  </p>
 
-* <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app"> SakaVault App </a>
-* <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app/tree/master/frontend"> SakaVault App - Front-end </a>
-* <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_api"> SakaVault API </a>
+## Preparação do ambiente (Frontend):
+<a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app/tree/master/frontend"> Clique aqui para visualizar o código do frontend </a>
+<p>
+<li> Instale <a href="https://nodejs.org/en/download/">NodeJS</a> versão 12.
+<li> Utilize o comando: <code>npm install</code> dentro da pasta do projeto para instalar algumas dependências
+<li> Clone o nosso projeto e utilize o comando <code> - yarn install</code> e <code> - yarn start </code>
+<li> Accesse: <code> http://localhost:3000 </code>
+</p>
 
-## Requisitos: 
+## Mais código fonte:
+<p>
+<li> <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_api"> SakaVault API </a>
+<li> <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app"> SakaVault App </a>
+</p>
+
+
+## Requisitos do sistema: 
 <p align="left">
   <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/SI-LGPD/wiki/Requisitos-Funcionais">
   <img alt="Requisitos Funcionais" src="https://user-images.githubusercontent.com/45819790/96163363-30e22900-0ef0-11eb-81c0-3e64724a22b5.png" height="60px" style="max-width:100%;"> </a>                                                                                                                                         
