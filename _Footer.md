@@ -7,9 +7,10 @@
 ## Preparação do ambiente (Frontend):
 <a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app/tree/master/frontend"> Clique aqui para visualizar o código do frontend </a>
 <p>
+<li> Clone o nosso projeto em uma pasta no seu computador
 <li> Instale <a href="https://nodejs.org/en/download/">NodeJS</a> versão 12.
 <li> Utilize o comando: <code>npm install</code> dentro da pasta do projeto para instalar algumas dependências
-<li> Clone o nosso projeto e utilize o comando <code> - yarn install</code> e <code> - yarn start </code>
+<li> Dentro da pasta do repositório clonado, execute no cmd: <code>npm install</code> para instalar as dependências em seguida execute o comando: <code> npm run start </code>
 <li> Accesse: <code> http://localhost:3000 </code>
 </p>
 
