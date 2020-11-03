@@ -1,7 +1,7 @@
 ### Esta wiki tem o objetivo de descrever e detalhar a motivação, o escopo e as tecnologias deste projeto.
 
 <p>
-  :point_right: <a href="https://sakavault-app-teal.vercel.app">Acesse a interface</a> 
+  :point_right: <a href="https://sakavault.netlify.app">Acesse a interface</a> 
   </p>
 
 ## Preparação do ambiente (Frontend):
