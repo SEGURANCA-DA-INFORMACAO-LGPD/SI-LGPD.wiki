@@ -5,7 +5,7 @@
   </p>
 
 ## Preparação do ambiente (Frontend):
-<a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app/tree/master/frontend"> Clique aqui para visualizar o código do frontend </a>
+<a href="https://github.com/SEGURANCA-DA-INFORMACAO-LGPD/sakavault_app"> Clique aqui para visualizar o código do frontend </a>
 <p>
 
 ## Configurações
