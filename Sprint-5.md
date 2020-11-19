@@ -1,11 +1,22 @@
+# Nesta sprint foram implementadas as seguintes funcionalidades:
+
 <p align="left">
 
 **Cadastro de novo usuário:**
-<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/98054500-d7e42180-1e19-11eb-92d5-bb218b1531bb.gif"> </p>
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724634-acf10300-2a92-11eb-9806-2d48add28def.gif"> </p>
 
-**Cadastro de novo segredo:**
-<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/98055608-a6b92080-1e1c-11eb-91e5-c3509d22e311.gif" height="448px" width="640px"> </p>
+**Efetuando Login:**
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724675-bbd7b580-2a92-11eb-8048-0813b8dd4816.gif"> </p>
+
+**Adicionando novo segredo:**
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724652-b24e4d80-2a92-11eb-8f7a-e8195332bc6a.gif"> </p>
+
+**Editando novo segredo:**
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724705-c6924a80-2a92-11eb-9a63-2137d4a948b0.gif"> </p>
 
 **Exclusão de segredo criado:**
-<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/98055610-a7ea4d80-1e1c-11eb-9e57-b512c61e0249.gif"> </p>
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724711-c85c0e00-2a92-11eb-9bfd-cfa8be2cc484.gif"> </p>
+
+**Excluindo conta:**
+<p> <img alt="Gif" src="https://user-images.githubusercontent.com/45819790/99724723-cb56fe80-2a92-11eb-9233-9c5f4cced444.gif"> </p>
 </p>
